@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Happy Anniversary</title>
+  <title>TO YOU</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,600;1,400&family=Mitr:wght@300;400;500&display=swap" rel="stylesheet">
@@ -23,19 +23,19 @@
       width: 100vw;
       height: 100vh;
       overflow: hidden;
-      background-color: #fff0f3;
+      background-color: #ffffff;
       display: flex;
       justify-content: center;
       align-items: center;
       touch-action: none;
     }
 
-    /* หน้าแรกใช้สีชมพูปกติ */
+    /* หน้าแรกใช้พื้นหลังสีขาวสะอาดตาตัดกับแดงคริสต์มาส */
     .app-viewport {
       position: relative;
       width: 100vw;
       height: 100vh;
-      background-color: #fff0f3;
+      background: radial-gradient(circle at center, #ffffff 60%, #ffeaea 100%);
       overflow: hidden;
     }
 
@@ -96,20 +96,29 @@
       transition: opacity 0.5s ease;
     }
 
+    /* กล่องไม้ขีดโทนแดง-ขาว คริสต์มาส */
     .matchbox-striker {
-      width: 210px;
+      width: 215px;
       height: 55px;
-      background: #d81159;
-      border: 2px solid #880e4f;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(216, 17, 89, 0.3);
+      background: #c1121f;
+      border: 2.5px solid #ffffff;
+      outline: 2px solid #9e0b16;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(193, 18, 31, 0.35);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #fff0f3;
+      color: #ffffff;
       font-size: 13px;
-      font-weight: 400;
-      background-image: repeating-linear-gradient(45deg, #c70039 0, #c70039 5px, #d81159 5px, #d81159 10px);
+      font-weight: 500;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+      background-image: repeating-linear-gradient(
+        45deg,
+        #9e0b16 0,
+        #9e0b16 6px,
+        #c1121f 6px,
+        #c1121f 12px
+      );
     }
 
     .matchstick-item {
@@ -126,6 +135,7 @@
     .matchstick-item:active { cursor: grabbing; }
     .matchstick-item img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
 
+    /* ปุ่มหัวใจ/ของขวัญเด้งดึ๋งโทนแดงคริสต์มาส */
     .bouncing-heart-trigger {
       position: absolute;
       bottom: 30px;
@@ -141,7 +151,7 @@
       outline: none !important;
       box-shadow: none !important;
       -webkit-tap-highlight-color: transparent;
-      filter: drop-shadow(0 4px 12px rgba(255, 105, 180, 0.8));
+      filter: drop-shadow(0 4px 14px rgba(217, 4, 41, 0.7));
     }
 
     @keyframes heartBounce {
@@ -149,14 +159,14 @@
       50% { transform: translateX(-50%) scale(1.25) rotate(-5deg); }
     }
 
-    /* หน้าเติมความรักใช้สีชมพูปกติ */
+    /* หน้าเติมความรักโทนขาว-แดงคริสต์มาส */
     .big-heart-modal {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
-      background-color: #fff0f3;
+      background: radial-gradient(circle at center, #ffffff 55%, #ffe5e5 100%);
       z-index: 200;
       display: none;
       flex-direction: column;
@@ -170,16 +180,16 @@
       width: 230px;
       height: 210px;
       cursor: pointer;
+      filter: drop-shadow(0 10px 22px rgba(217, 4, 41, 0.35));
     }
 
     .big-heart-shape {
       width: 100%;
       height: 100%;
-      background-color: rgba(255, 255, 255, 0.9);
+      background-color: #ffffff;
       clip-path: path('M115,190 C115,190 20,125 20,65 C20,32 42,15 72,15 C91,15 105,25 115,38 C125,25 139,15 158,15 C188,15 210,32 210,65 C210,125 115,190 115,190 Z');
       position: relative;
-      border: 3px solid #ff69b4;
-      box-shadow: 0 10px 25px rgba(255, 105, 180, 0.5);
+      border: 3px solid #d90429;
     }
 
     .heart-water-fill {
@@ -188,13 +198,13 @@
       left: 0;
       width: 100%;
       height: 0%;
-      background: linear-gradient(0deg, #ff1493, #ff69b4, #ffb6c1);
+      background: linear-gradient(0deg, #9e0b16, #d90429, #ff4d6d);
       transition: height 0.12s ease-out;
-      box-shadow: 0 -4px 12px rgba(255, 20, 147, 0.6);
+      box-shadow: 0 -4px 12px rgba(217, 4, 41, 0.6);
     }
 
     .fill-instruction {
-      color: #d81159;
+      color: #c1121f;
       font-size: 16px;
       margin-top: 25px;
       font-weight: 600;
@@ -203,17 +213,18 @@
     }
 
     @keyframes pulseText {
-      0%, 100% { opacity: 0.8; }
+      0%, 100% { opacity: 0.85; }
       50% { opacity: 1; }
     }
 
-    /* หน้ารูป (Polaroid) ใช้ไฟล์ พื้นหลัง.jpg เฉพาะหน้านี้ */
+    /* หน้ารูป (Polaroid) */
     .polaroid-overlay {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
+      background-color: #fff5f5;
       background-image: url('พื้นหลัง.jpg');
       background-size: cover;
       background-position: center;
@@ -232,9 +243,10 @@
       position: absolute;
       width: 115px;
       background: #ffffff;
-      padding: 3px 3px 12px 3px;
-      box-shadow: 0 4px 12px rgba(255, 105, 180, 0.25), 0 2px 4px rgba(216, 17, 89, 0.15);
-      border-radius: 2px;
+      border: 1.5px solid #ffccd5;
+      padding: 4px 4px 12px 4px;
+      box-shadow: 0 6px 15px rgba(193, 18, 31, 0.22), 0 2px 5px rgba(0, 0, 0, 0.08);
+      border-radius: 4px;
       cursor: pointer;
       opacity: 0;
       transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), 
@@ -250,9 +262,9 @@
       width: 100%;
       height: auto;
       object-fit: contain;
-      border-radius: 1px;
+      border-radius: 2px;
       display: block;
-      background-color: #fff0f3;
+      background-color: #fff5f5;
       transition: max-height 0.4s ease;
     }
 
@@ -262,7 +274,7 @@
       overflow: hidden;
       text-align: center;
       font-size: 11px;
-      color: #880e4f;
+      color: #9e0b16;
       margin-top: 0;
       font-weight: 500;
       line-height: 1.3;
@@ -273,18 +285,19 @@
       opacity: 0;
       pointer-events: none;
       position: absolute;
-      top: -8px;
-      right: -8px;
+      top: -9px;
+      right: -9px;
       width: 26px;
       height: 26px;
-      background: #ff1493;
-      color: white;
+      background: #d90429;
+      border: 2px solid #ffffff;
+      color: #ffffff;
       border-radius: 50%;
       text-align: center;
-      line-height: 26px;
-      font-size: 13px;
+      line-height: 22px;
+      font-size: 12px;
       font-weight: bold;
-      box-shadow: 0 2px 8px rgba(255, 20, 147, 0.4);
+      box-shadow: 0 2px 8px rgba(217, 4, 41, 0.45);
       cursor: pointer;
       z-index: 10;
       transition: opacity 0.3s ease, transform 0.3s ease;
@@ -345,8 +358,9 @@
       max-width: 92vw !important;
       height: auto !important;
       padding: 10px 10px 20px 10px !important;
-      box-shadow: 0 30px 60px rgba(216, 17, 89, 0.35) !important;
-      border-radius: 6px;
+      border: 2px solid #d90429 !important;
+      box-shadow: 0 30px 60px rgba(158, 11, 22, 0.35) !important;
+      border-radius: 8px;
       animation: none !important;
       opacity: 1 !important;
       display: flex;
@@ -359,7 +373,7 @@
       max-width: 100% !important;
       max-height: 75vh !important;
       object-fit: contain !important;
-      border-radius: 3px;
+      border-radius: 4px;
       background-color: #ffffff;
     }
 
@@ -376,27 +390,28 @@
       transform: scale(1);
     }
 
+    /* ปุ่มย้อนกลับโทนแดง-ขาว คริสต์มาส */
     .back-to-message-btn {
       position: absolute;
       bottom: 25px;
       left: 50%;
       transform: translateX(-50%);
-      background: #ff1493;
+      background: #c1121f;
       color: #ffffff;
-      border: none;
-      padding: 10px 22px;
+      border: 2px solid #ffffff;
+      padding: 10px 26px;
       border-radius: 25px;
       font-size: 14px;
       font-weight: 500;
       cursor: pointer;
       z-index: 400;
-      box-shadow: 0 4px 15px rgba(255, 20, 147, 0.5);
+      box-shadow: 0 4px 15px rgba(193, 18, 31, 0.45);
       transition: transform 0.2s, background-color 0.2s;
     }
 
     .back-to-message-btn:active {
       transform: translateX(-50%) scale(0.95);
-      background: #c70039;
+      background: #9e0b16;
     }
 
     .floating-heart {
@@ -405,7 +420,7 @@
       z-index: 350;
       font-size: 26px;
       animation: floatUp 2.2s ease-out forwards;
-      filter: drop-shadow(0 2px 6px rgba(255, 105, 180, 0.6));
+      filter: drop-shadow(0 2px 6px rgba(217, 4, 41, 0.45));
     }
 
     @keyframes floatUp {
@@ -443,7 +458,7 @@
       <img id="matchImg" src="ไม้ขีด.png" alt="ไม้ขีด">
     </div>
 
-    <div class="bouncing-heart-trigger" id="heartTrigger">💖</div>
+    <div class="bouncing-heart-trigger" id="heartTrigger">❤️</div>
 
     <div class="big-heart-modal" id="heartModal">
       <div class="big-heart-container" id="bigHeartContainer">
@@ -451,7 +466,7 @@
           <div class="heart-water-fill" id="waterFill"></div>
         </div>
       </div>
-      <p class="fill-instruction">แตะหรือกดค้างเพื่อเติมความรัก ✨</p>
+      <p class="fill-instruction">แตะหรือกดค้างเพื่อเติมความสุขคริสต์มาส 🎄❄️</p>
     </div>
 
     <div class="polaroid-overlay" id="polaroidOverlay">
@@ -550,15 +565,17 @@
 
     window.addEventListener('resize', resizeCanvas);
 
+    // ประกายไฟโทนแดง-ทอง-ขาวคริสต์มาส
     function createSparks(x, y, count = 3, spread = 8) {
+      const sparkColors = ['#d90429', '#ef233c', '#ffffff', '#ffb703'];
       for (let i = 0; i < count; i++) {
         particles.push({
           x: x,
           y: y,
           vx: (Math.random() - 0.5) * spread,
           vy: (Math.random() - 0.5) * spread - 1.2,
-          size: Math.random() * 3 + 1,
-          color: `hsl(${Math.random() * 30 + 320}, 100%, 60%)`,
+          size: Math.random() * 3 + 1.2,
+          color: sparkColors[Math.floor(Math.random() * sparkColors.length)],
           alpha: 1,
           life: Math.random() * 18 + 10
         });
@@ -704,24 +721,25 @@
           ctx.fill();
           ctx.restore();
 
+          /* ขอบรอยไหม้โทนแดงเข้ม-ส้มไฟ-ขาวประกาย */
           fxCtx.save();
           drawSmoothPath(fxCtx, cx, cy, burnRadius, 25);
-          fxCtx.strokeStyle = 'rgba(120, 30, 60, 0.4)';
+          fxCtx.strokeStyle = 'rgba(130, 10, 20, 0.45)';
           fxCtx.lineWidth = 22;
-          fxCtx.shadowColor = 'rgba(80, 15, 40, 0.7)';
+          fxCtx.shadowColor = 'rgba(90, 5, 15, 0.75)';
           fxCtx.shadowBlur = 12;
           fxCtx.stroke();
 
           drawSmoothPath(fxCtx, cx, cy, burnRadius, 8);
-          fxCtx.strokeStyle = 'rgba(70, 10, 30, 0.9)';
+          fxCtx.strokeStyle = 'rgba(85, 8, 15, 0.9)';
           fxCtx.lineWidth = 12;
           fxCtx.stroke();
 
           drawSmoothPath(fxCtx, cx, cy, burnRadius);
-          fxCtx.strokeStyle = 'rgba(255, 105, 180, 0.85)';
+          fxCtx.strokeStyle = 'rgba(239, 35, 60, 0.95)';
           fxCtx.lineWidth = 5;
-          fxCtx.shadowColor = '#ff1493';
-          fxCtx.shadowBlur = 12;
+          fxCtx.shadowColor = '#d90429';
+          fxCtx.shadowBlur = 14;
           fxCtx.stroke();
           fxCtx.restore();
 
@@ -798,13 +816,14 @@
     }, { passive: false });
     window.addEventListener('touchend', stopWatering);
 
-    const pinkHearts = ['💖', '🩷', '💗', '💓', '✨'];
+    /* ไอคอนลอยโทนแดง-ขาว คริสต์มาส */
+    const christmasIcons = ['❤️', '❄️', '🤍', '🎄', '✨', '🎁'];
 
     function createFloatingHearts(count = 1, customX = null, customY = null) {
       for (let i = 0; i < count; i++) {
         const heart = document.createElement('div');
         heart.className = 'floating-heart';
-        heart.innerText = pinkHearts[Math.floor(Math.random() * pinkHearts.length)];
+        heart.innerText = christmasIcons[Math.floor(Math.random() * christmasIcons.length)];
         
         const startX = customX !== null ? (customX + (Math.random() * 60 - 30)) : (Math.random() * (viewport.clientWidth - 40) + 20);
         const startY = customY !== null ? (customY + (Math.random() * 40 - 20)) : (viewport.clientHeight / 2 + 50);
@@ -829,11 +848,11 @@
     }
 
     const polaroidData = [
-      { img: 'photo1.jpg', text: 'เคานต์ดาวน์ปีแรกของเรา ปี 67', top: '10%', left: '12%', rotate: '-7deg', duration: '1.8s', delay: '0s' },
-      { img: 'photo2.jpg', text: 'ไปเที่ยวทะเลด้วยกันครั้งแรก<br>ตอนนั้นที่รักผอมมาก 5555', top: '10%', left: '52%', rotate: '6deg', duration: '2.4s', delay: '0.4s' },
-      { img: 'photo3.jpg', text: 'แต่จริงๆแล้วที่รักหลับก็น่ารักดีนะ<br>เพราะตื่นก็จะบ่นไม่หยุด 555', top: '38%', left: '32%', rotate: '-2deg', duration: '1.6s', delay: '0.2s' },
-      { img: 'photo4.jpg', text: 'เป็นรูปแรกที่ถูกที่รักชม<br>ว่าถ่ายสวยโดยรวม 5555', top: '60%', left: '10%', rotate: '5deg', duration: '2.2s', delay: '0.6s' },
-      { img: 'photo5.jpg', text: 'นานๆที มีรูปคู่<br>ไม่มีอะไรมากรักนะ3000', top: '62%', left: '54%', rotate: '-5deg', duration: '2.0s', delay: '0.3s' }
+      { img: 'photo1.jpg', text: 'เอาของขวัญไปให้วันเกิด', top: '10%', left: '12%', rotate: '-7deg', duration: '1.8s', delay: '0s' },
+      { img: 'photo2.jpg', text: 'อันนี้เห็นครูชอบเลยซื้อมาให้', top: '10%', left: '52%', rotate: '6deg', duration: '2.4s', delay: '0.4s' },
+      { img: 'photo3.jpg', text: 'ไปไหนไม่รู้แต่ครูเค้าสวยมาก', top: '38%', left: '32%', rotate: '-2deg', duration: '1.6s', delay: '0.2s' },
+      { img: 'photo4.jpg', text: 'เอากรอบรูปไปให้<br>เพราะอยากให้ครูยิ้ม', top: '60%', left: '10%', rotate: '5deg', duration: '2.2s', delay: '0.6s' },
+      { img: 'photo5.jpg', text: 'อันนี้ครูเค้าสวยมากกก', top: '62%', left: '54%', rotate: '-5deg', duration: '2.0s', delay: '0.3s' }
     ];
 
     function showPolaroidsSimultaneously() {
